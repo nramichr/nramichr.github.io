@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaJam Coffee Bar: Jobs</title>
+  <link rel="stylesheet" href="javajam.css">
+</head>
+<body>
+<div id="wrapper">
+<header>
+<h1>JavaJam Coffee Bar</h1>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="music.html">Music</a></li>
+    <li><a href="jobs.html">Jobs</a></li>
+  </ul>
+</nav>
+<main>
+    <div id="herojobs"></div>
+    <h2>Jobs at JavaJam</h2>
+    <p>Want to work at JavaJam? Fill out the form below to start your application. All information is required.</p>
+  <form method="post" action="https://webdevbasics.net/scripts/javajam8.php">
+    <label for="myFName">First Name:</label>
+    <input type="text" name="myFName" id="myFName" required>
+    <label for="myLName">Last Name:</label>
+    <input type="text" name="myLName" id="myLName" required>
+    <label for="myAddress">Street Address:</label>
+    <input type="text" name="myAddress" id="myAddress" required>
+    <label for="myEmail">E-mail:</label>
+    <input type="email" name="myEmail" id="myEmail" required>
+    <label for="myCity">Applicant's City:</label>
+    <input type="text" name="myCity" id="myCity" required>
+    <label for="myState">Applicant's State:</label>
+    <input type="text" name="myState" id="myState" required>
+    <label for="myZip">Applicant's Zip Code:</label>
+    <input type="text" name="myZip" id="myZip" required>
+    <label for="myPhone">Phone Number (plus area code):</label>
+    <input type="tel" name="myPhone" id="myPhone" maxlength="14" minlength="10" required>
+    <label for="myStart">Start Date:</label>
+    <input type="date" name="myStart" id="myStart" required>
+    <label for="myExperience">Experience:</label>
+    <textarea name="myExperience" id="myExperience" rows="2" cols="20" required></textarea>
+    <input type="submit" value="Apply Now" id="mySubmit">
+</form>
+</main>
+<footer>
+    <p>Copyright &copy; 2020 JavaJam Coffee Bar<br>
+    <a href="mailto:christian@ramirezflores.com">christian@ramirezflores.com</a></p>
+</footer>
+</div>
+</body>
+</html>
