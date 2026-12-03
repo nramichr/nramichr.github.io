@@ -96,7 +96,8 @@ form { display: flex;
        flex-direction: column;
        padding-left: 1em; width: 80%; }
 input, textarea { margin-bottom: .5em; }
-
+audio { display: block; 
+        margin-top: 1em;}
 @media (min-width: 600px) {
   header { text-align: center;
            padding-left: 0; }
